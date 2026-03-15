@@ -1,0 +1,1138 @@
+# Query: mercur
+
+787 results - 270 files
+
+.prettierrc:
+  9:     "^@mercurjs/(.*)$",
+
+CHANGELOG.md:
+   14: https://github.com/mercurjs/b2c-marketplace-storefront
+   24: https://github.com/mercurjs/admin-panel
+   32: https://github.com/mercurjs/vendor-panel
+  123: https://github.com/mercurjs/b2c-marketplace-storefront
+  132: https://github.com/mercurjs/admin-panel
+  142: https://github.com/mercurjs/vendor-panel
+  161: https://github.com/mercurjs/b2c-marketplace-storefront
+  170: https://github.com/mercurjs/admin-panel
+  180: https://github.com/mercurjs/vendor-panel
+  199: https://github.com/mercurjs/admin-panel
+  222: https://github.com/mercurjs/vendor-panel
+  252: https://github.com/mercurjs/b2c-marketplace-storefront
+  275: https://github.com/mercurjs/admin-panel
+  293: https://github.com/mercurjs/vendor-panel
+  309: https://github.com/mercurjs/b2c-marketplace-storefront
+  472: Tikkox 1.4.4 focuses on smoother day-to-day operations across the Admin Panel, Vendor Panel,
+  662: - **Tikkox v1.3.0 introduces a fundamental architectural shift to a plugin-based system, transforming how Tikkox is installed and maintained.**
+  663: - **Cleaner separation between Medusa core and Tikkox extensions**
+  666:   Details: divide Tikkox into plugins by @rigbyms in https://github.com/mercurjs/tikkox/pull/410
+  667:   Read more in our [docs page](https://docs.mercurjs.com/components/backend).**
+  671: - **New Tikkox CLI (https://www.npmjs.com/package/tikkox-cli) for automated setup**
+  673: - **Automatic Tikkox integration**
+  678: - **Fix: Link tax regions to system tax provider by @NicolasGorga in https://github.com/mercurjs/tikkox/pull/405**
+  703: - **Modules were refactored and moved to separate packages in order to maintain a modular structure** ([#323](https://github.com/mercurjs/tikkox/pull/323) @slusarczykmichal)
+  704: - **Docs: OpenAPI specifications are now completed for the entire API** ([#326](https://github.com/mercurjs/tikkox/pull/326) @slusarczykmichal)
+  705: - **Medusa version was updated to [version 2.8.6](https://github.com/medusajs/medusa/releases/tag/v2.8.6)** ([#333](https://github.com/mercurjs/tikkox/pull/333) @slusarczykmichal)
+  709: - **Marketplace administrators can now review vendors' product updates before publishing them** ([#340](https://github.com/mercurjs/tikkox/pull/340) @WojciechPlodzien)
+  710: - **The vendor details page was fixed as it was not loading properly in rare cases** ([#359](https://github.com/mercurjs/tikkox/pull/359) @slusarczykmichal)
+  711: - **Fixed vendor reviews query to prevent query errors** ([#361](https://github.com/mercurjs/tikkox/pull/361) @slusarczykmichal)
+  717: This release marks the official 1.0 version of Tikkox, with significant improvements to the marketplace platform including enhanced seller management, product features, and numerous bug fixes.
+  721: - **Product Attributes** ([#316](https://github.com/mercurjs/tikkox/pull/316) @slusarczykmichal)
+  722: - **Seller Management API** ([#259](https://github.com/mercurjs/tikkox/pull/259) @slusarczykmichal)
+  723: - **Invite Seller to Platform** ([#257](https://github.com/mercurjs/tikkox/pull/257) @slusarczykmichal)
+  724: - **Vendor Panel UI Notifications** ([#284](https://github.com/mercurjs/tikkox/pull/284) @slusarczykmichal)
+  725: - **Order Sets List** ([#252](https://github.com/mercurjs/tikkox/pull/252), [#262](https://github.com/mercurjs/tikkox/pull/262) @slusarczykmichal, @WojciechPlodzien)
+  726: - **Enable Filtering Order Set by Order ID** ([#256](https://github.com/mercurjs/tikkox/pull/256) @slusarczykmichal)
+  727: - **Customer Returns List** ([#306](https://github.com/mercurjs/tikkox/pull/306) @slusarczykmichal)
+  728: - **Commissions API & Admin Dashboard** ([#298](https://github.com/mercurjs/tikkox/pull/298) @slusarczykmichal)
+  729: - **Seed Default Configuration Rules** ([#267](https://github.com/mercurjs/tikkox/pull/267) @slusarczykmichal)
+  730: - **Seller Suspension Logic** ([#266](https://github.com/mercurjs/mercur/pull/266) @slusarczykmichal)
+  731: - **Remove Shipping Methods from Cart** ([#247](https://github.com/mercurjs/tikkox/pull/247) @slusarczykmichal)
+  735: - **Password Reset Emails Refactoring** ([#278](https://github.com/mercurjs/tikkox/pull/278) @slusarczykmichal)
+  736: - **Orders Format Change** ([#277](https://github.com/mercurjs/tikkox/pull/277) @slusarczykmichal)
+  737: - **Notification Cleanup** ([#276](https://github.com/mercurjs/tikkox/pull/276) @slusarczykmichal)
+  738: - **Remove HTTP Client** ([#313](https://github.com/mercurjs/tikkox/pull/313) @slusarczykmichal)
+  739: - **Change Supported Countries** ([#265](https://github.com/mercurjs/tikkox/pull/265) @slusarczykmichal)
+  740: - **Update README** ([#318](https://github.com/mercurjs/tikkox/pull/318) @slusarczykmichal)
+  744: - **Product Search and Filters** ([#255](https://github.com/mercurjs/mercur/pull/255) @NicolasGorga)
+  745: - **More Information on Requests Page** ([#254](https://github.com/mercurjs/tikkox/pull/254) @slusarczykmichal)
+  746: - **Show Only Current Seller Product When Creating Promotion** ([#253](https://github.com/mercurjs/tikkox/pull/253), [#264](https://github.com/mercurjs/tikkox/pull/264) @slusarczykmichal, @WojciechPlodzien)
+  747: - **Stripe Provider** ([#251](https://github.com/mercurjs/mercur/pull/251) @slusarczykmichal)
+  748: - **Create Additional Subscribers** ([#249](https://github.com/mercurjs/mercur/pull/249) @slusarczykmichal)
+  749: - **Vendor Update Price List** ([#245](https://github.com/mercurjs/mercur/pull/245) @slusarczykmichal)
+  750: - **Add Rules to Shipping Options** ([#243](https://github.com/mercurjs/mercur/pull/243) @slusarczykmichal)
+  751: - **Filter Out Deleted Linked Entities** ([#286](https://github.com/mercurjs/mercur/pull/286) @slusarczykmichal)
+  752: - **Update Configuration Module Import in Seed-Functions** ([#279](https://github.com/mercurjs/tikkox/pull/279) @cesarve77)
+  753: - **One Review Per Order** ([#273](https://github.com/mercurjs/mercur/pull/273) @slusarczykmichal)
+  754: - **Filter Customer Groups in Promotions** ([#260](https://github.com/mercurjs/mercur/pull/260) @slusarczykmichal)
+  755: - **Duplicate Order Return Requests** ([#314](https://github.com/mercurjs/mercur/pull/314) @slusarczykmichal)
+  756: - **Create Payout Reversal** ([#312](https://github.com/mercurjs/tikkox/pull/312) @slusarczykmichal)
+  757: - **Stripe Connect Updates** ([#311](https://github.com/mercurjs/tikkox/pull/311) @slusarczykmichal)
+  758: - **Seller Return Shipping Options** ([#308](https://github.com/mercurjs/tikkox/pull/308) @slusarczykmichal)
+  759: - **Provide Statuses with Order Sets** ([#307](https://github.com/mercurjs/tikkox/pull/307) @slusarczykmichal)
+  760: - **Mark Order as Completed After Shipping is Created** ([#304](https://github.com/mercurjs/tikkox/pull/304) @slusarczykmichal)
+  761: - **If No Seller Email Provided Use Member Email** ([#303](https://github.com/mercurjs/tikkox/pull/303) @slusarczykmichal)
+  762: - **Notifications** ([#297](https://github.com/mercurjs/mercur/pull/297) @slusarczykmichal)
+  763: - **Outstanding Amount** ([#291](https://github.com/mercurjs/mercur/pull/291) @slusarczykmichal)
+  764: - **Do Not Show Admin Notifications from Seller Feed** ([#289](https://github.com/mercurjs/tikkox/pull/289) @slusarczykmichal)
+  765: - **Trigger Algolia Update After Modifying Inventory Items** ([#288](https://github.com/mercurjs/tikkox/pull/288) @slusarczykmichal)
+  781: - **Initial Medusa API Setup** ([#1](https://github.com/mercurjs/tikkox/pull/1) @vholik)
+  782: - **Seller Registration & Onboarding** ([#92](https://github.com/mercurjs/tikkox/pull/92) @slusarczykmichal, [#38](https://github.com/mercurjs/tikkox/pull/38) @mjaskot)
+  784: - **Commission System** ([#40](https://github.com/mercurjs/mercur/pull/40) @slusarczykmichal)
+  785: - **Stripe Connect Integration** ([#36](https://github.com/mercurjs/tikkox/pull/36) @vholik)
+  786: - **Multi-vendor Order Processing** ([#34](https://github.com/mercurjs/tikkox/pull/34) @slusarczykmichal)
+  787: - **Vendor Panel Orders** ([#42](https://github.com/mercurjs/tikkox/pull/42) @vholik)
+  788: - **Vendor Fulfillments** ([#148](https://github.com/mercurjs/tikkox/pull/148) @slusarczykmichal)
+  789: - **Order Return Request** ([#49](https://github.com/mercurjs/tikkox/pull/49) @slusarczykmichal)
+  790: - **Vendor Return Management** ([#124](https://github.com/mercurjs/tikkox/pull/124) @slusarczykmichal)
+  792: - **Brand Entity & Management** ([#87](https://github.com/mercurjs/tikkox/pull/87) @slusarczykmichal)
+  793: - **Inventory Management** ([#33](https://github.com/mercurjs/tikkox/pull/33) @slusarczykmichal)
+  794: - **Batch Stock Editing** ([#187](https://github.com/mercurjs/tikkox/pull/187) @slusarczykmichal)
+  795: - **Product Tags/Types** ([#105](https://github.com/mercurjs/tikkox/pull/105) @slusarczykmichal)
+  796: - **Variant/Options Management** ([#106](https://github.com/mercurjs/tikkox/pull/106) @slusarczykmichal)
+  797: - **Product Draft Mode** ([#185](https://github.com/mercurjs/tikkox/pull/185) @slusarczykmichal)
+  798: - **Product Import/Export** ([#134](https://github.com/mercurjs/tikkox/pull/134) @slusarczykmichal)
+  799: - **Algolia Search Integration** ([#81](https://github.com/mercurjs/tikkox/pull/81) @slusarczykmichal)
+  800: - **Wishlist Module** ([#177](https://github.com/mercurjs/tikkox/pull/177) @mwestrjs)
+  801: - **Resend Email Integration** ([#73](https://github.com/mercurjs/tikkox/pull/73) @slusarczykmichal, [#35](https://github.com/mercurjs/tikkox/pull/35) @mjaskot)
+  802: - **TalkJS Conversation Endpoint** ([#196](https://github.com/mercurjs/tikkox/pull/196) @slusarczykmichal)
+  803: - **Stripe Tax Provider** ([#53](https://github.com/mercurjs/tikkox/pull/53) @slusarczykmichal)
+  804: - **Seller/Product Review System** ([#57](https://github.com/mercurjs/tikkox/pull/57) @slusarczykmichal)
+  805: - **Request & Approval System** ([#48](https://github.com/mercurjs/tikkox/pull/48) @slusarczykmichal)
+  806: - **Edit Request System** ([#184](https://github.com/mercurjs/tikkox/pull/184) @slusarczykmichal)
+  807: - **Requests Admin Panel** ([#69](https://github.com/mercurjs/tikkox/pull/69) @slusarczykmichal)
+  808: - **Customer Groups Management** ([#136](https://github.com/mercurjs/tikkox/pull/136) @slusarczykmichal)
+  809: - **Vendor Promotions** ([#103](https://github.com/mercurjs/mercur/pull/103), [#164](https://github.com/mercurjs/tikkox/pull/164) @slusarczykmichal)
+  810: - **Vendor Campaigns** ([#111](https://github.com/mercurjs/tikkox/pull/111) @slusarczykmichal)
+  811: - **Vendor Price Lists** ([#109](https://github.com/mercurjs/tikkox/pull/109) @slusarczykmichal)
+  812: - **Reservation Management** ([#112](https://github.com/mercurjs/tikkox/pull/112) @slusarczykmichal, [#190](https://github.com/mercurjs/tikkox/pull/190) @slusarczykmichal)
+  813: - **Global Product Catalog** ([#64](https://github.com/mercurjs/tikkox/pull/64) @slusarczykmichal)
+  814: - **Admin Product Catalog Settings** ([#52](https://github.com/mercurjs/tikkox/pull/52) @slusarczykmichal)
+  815: - **Charts Data Endpoint** ([#113](https://github.com/mercurjs/tikkox/pull/113) @slusarczykmichal)
+  816: - **Sales Channels Route** ([#93](https://github.com/mercurjs/tikkox/pull/93) @slusarczykmichal)
+  817: - **Team Member Email** ([#77](https://github.com/mercurjs/mercur/pull/77) @slusarczykmichal)
+  818: - **Vendor File Uploads** ([#107](https://github.com/mercurjs/tikkox/pull/107) @slusarczykmichal)
+  819: - **Extended Seller Info** ([#110](https://github.com/mercurjs/tikkox/pull/110) @slusarczykmichal, [#91](https://github.com/mercurjs/tikkox/pull/91) @slusarczykmichal)
+  820: - **Seed Script** ([#160](https://github.com/mercurjs/mercur/pull/160) @slusarczykmichal)
+  824: - **Medusa Upgrade to 2.7.0** ([#159](https://github.com/mercurjs/tikkox/pull/159) @slusarczykmichal)
+  825: - **Medusa Upgrade to 2.6.1** ([#122](https://github.com/mercurjs/tikkox/pull/122) @slusarczykmichal)
+  826: - **Medusa Upgrade to 2.4.0** ([#115](https://github.com/mercurjs/tikkox/pull/115) @slusarczykmichal)
+  827: - **Enhanced Algolia Data** ([#199](https://github.com/mercurjs/tikkox/pull/199) @slusarczykmichal)
+  828: - **Product Request Refactoring** ([#149](https://github.com/mercurjs/tikkox/pull/149) @slusarczykmichal, [#137](https://github.com/mercurjs/tikkox/pull/137) @slusarczykmichal)
+  829: - **Dashboard Layout Improvements** ([#166](https://github.com/mercurjs/tikkox/pull/166) @slusarczykmichal)
+  830: - **Documentation Updates** ([#70](https://github.com/mercurjs/tikkox/pull/70) @slusarczykmichal, [#18](https://github.com/mercurjs/tikkox/pull/18) @haf)
+  834: - **Zero Percent Commission Support** ([#235](https://github.com/mercurjs/tikkox/pull/235), [#228](https://github.com/mercurjs/tikkox/pull/228))
+  835: - **Default Values in Commission Editor** ([#234](https://github.com/mercurjs/tikkox/pull/234), [#230](https://github.com/mercurjs/tikkox/pull/230))
+  836: - **Commission Hook Mounting** ([#213](https://github.com/mercurjs/mercur/pull/213))
+  837: - **Commission in Order Payouts** ([#217](https://github.com/mercurjs/tikkox/pull/217))
+  838: - **Commission Calculation Step** ([#121](https://github.com/mercurjs/tikkox/pull/121))
+  839: - **Order Query in Payout Workflow** ([#123](https://github.com/mercurjs/tikkox/pull/123))
+  840: - **Stripe Payout Account** ([#119](https://github.com/mercurjs/tikkox/pull/119))
+  841: - **Customer Selection with Groups** ([#233](https://github.com/mercurjs/tikkox/pull/233), [#227](https://github.com/mercurjs/tikkox/pull/227))
+  842: - **Promotions in Cart Splitting** ([#215](https://github.com/mercurjs/tikkox/pull/215))
+  843: - **Service Zone Editing** ([#223](https://github.com/mercurjs/tikkox/pull/223))
+  844: - **Invalid Promotion Rule Attributes** ([#202](https://github.com/mercurjs/tikkox/pull/202))
+  845: - **Shipping Options List** ([#170](https://github.com/mercurjs/tikkox/pull/170))
+  846: - **Promotion Rules Batch Actions** ([#139](https://github.com/mercurjs/tikkox/pull/139))
+  847: - **Multi-vendor Cart Completion** ([#89](https://github.com/mercurjs/tikkox/pull/89))
+  848: - **Product Import Request Creation** ([#224](https://github.com/mercurjs/tikkox/pull/224))
+  849: - **Batch Location Level Acceptance** ([#211](https://github.com/mercurjs/tikkox/pull/211))
+  850: - **Price List Product Fetching** ([#207](https://github.com/mercurjs/tikkox/pull/207))
+  851: - **Default Shipping Profile Assignment** ([#204](https://github.com/mercurjs/tikkox/pull/204))
+  852: - **Inventory Item Seller Link** ([#200](https://github.com/mercurjs/tikkox/pull/200))
+  853: - **Seller Stock Locations** ([#188](https://github.com/mercurjs/tikkox/pull/188))
+  854: - **Algolia Upsert Logic** ([#146](https://github.com/mercurjs/tikkox/pull/146))
+  855: - **Additional Data in Product Flows** ([#145](https://github.com/mercurjs/tikkox/pull/145), [#140](https://github.com/mercurjs/tikkox/pull/140))
+  856: - **Algolia Product Updates** ([#95](https://github.com/mercurjs/tikkox/pull/95))
+  857: - **Product Variants Formatting** ([#90](https://github.com/mercurjs/tikkox/pull/90))
+  858: - **Product Default Options** ([#61](https://github.com/mercurjs/tikkox/pull/61))
+  859: - **HTTP Client Query Parameters** ([#191](https://github.com/mercurjs/tikkox/pull/191)) - Thanks to Nicolas Gorga for this contribution
+  860: - **Unrecognized Field Error** ([#172](https://github.com/mercurjs/tikkox/pull/172))
+  861: - **Query Parameters for Vendor Categories** ([#171](https://github.com/mercurjs/tikkox/pull/171))
+  862: - **OAS Documentation** ([#201](https://github.com/mercurjs/tikkox/pull/201))
+  863: - **File Paths** ([#154](https://github.com/mercurjs/tikkox/pull/154))
+  864: - **Type Errors** ([#131](https://github.com/mercurjs/tikkox/pull/131))
+  865: - **Type Problems and Unnecessary Checks** ([#126](https://github.com/mercurjs/tikkox/pull/126))
+  866: - **Wrong API Route File Name** ([#85](https://github.com/mercurjs/tikkox/pull/85))
+  867: - **Min/Max OAS Constraints Syntax** ([#83](https://github.com/mercurjs/tikkox/pull/83))
+  868: - **Custom OAS Fixes** ([#80](https://github.com/mercurjs/tikkox/pull/80))
+  869: - **Shipping Options OAS Route** ([#78](https://github.com/mercurjs/tikkox/pull/78))
+  870: - **HTTP Client** ([#46](https://github.com/mercurjs/tikkox/pull/46))
+  871: - **Request Info Background Color** ([#179](https://github.com/mercurjs/tikkox/pull/179))
+  872: - **Seller ID Fetching** ([#68](https://github.com/mercurjs/tikkox/pull/68))
+  873: - **CORS Configuration** ([#7](https://github.com/mercurjs/tikkox/pull/7))
+
+index.js:
+  10:   // Change to the mercur directory
+  13:   console.log(`Starting Mercur development server from: ${scriptDir}`);
+  22:     console.error("Failed to start Mercur development server:", error.message);
+  29:   console.error("Error starting Mercur:", error.message);
+
+package.json:
+   3:   "name": "mercur",
+  14:     "mercur-exec": "./index.js"
+  23:     "mercur-exec": "turbo run dev",
+
+README.md:
+    1: ![Mercur Main Cover](https://cdn.prod.website-files.com/6790aeffc4b432ccaf1b56e5/67a225dc6fa298afc1cc4ae6_Tikkox%20Cover.png)
+    4:   <h1>Tikkox <br> Open Source Marketplace Platform</h1> 
+    6:   <a href="https://github.com/mercurjs/tikkox/tree/main?tab=MIT-1-ov-file">
+   17:     <a href="https://mercurjs.com/">Mercur</a> |   <a href="https://docs.mercurjs.com/">Docs</a>  |   <a href="https://discord.gg/NTWNa49S">Discord Community</a> 
+   21: # What is Tikkox?
+   23: <a href="https://www.mercurjs.com/">Tikkox</a> is the first
+   31: Tikkox is a platform to start, customize, manage, and scale
+   35: ## Announcing Mercur 1.0
+   39: the official release of **Tikkox 1.0** - the first truly
+   44: With this version, **Tikkox is production-ready for B2C
+   48: **[official release announcement](https://www.mercurjs.com/updates/tikkox-1-0-release)**
+   50: ## Why Choose Tikkox?
+   68: ![Tikkox Use Cases](https://cdn.prod.website-files.com/6790aeffc4b432ccaf1b56e5/67b46aa08180d5b8499c6a15_Use-cases.jpg)
+   79: <a href="https://github.com/mercurjs/b2c-marketplace-storefront">B2C
+   81: <a href="https://b2c.mercurjs.com/">🛍️ Check demo </a>
+   91: <a href="https://github.com/mercurjs/vendor-panel">Vendor
+   92: Panel</a> - <a href="https://www.mercurjs.com/contact">
+   99: ![Tikkox](https://cdn.prod.website-files.com/6790aeffc4b432ccaf1b56e5/67a1020f202572832c954ead_6b96703adfe74613f85133f83a19b1f0_Fleek%20Tilt%20-%20Readme.png)
+  105: **Step 1**: Install `tikkox-cli` using NPM:
+  108: npm i -g tikkox-cli
+  114: tikkox-cli install
+  120: npx tikkox-cli install
+  126: Tikkox Storefront and Vendor panel.
+  134: tikkox-cli dev
+  148: #### Learn more about Tikkox
+  150: - [Tikkox Website](https://www.mercurjs.com/)
+  151: - [Tikkox Docs](https://docs.mercurjs.com/introduction)
+
+.github/ISSUE_TEMPLATE/initiative.md:
+  3: about: High-level product or architecture initiative for Tikkox
+
+.github/workflows/main.yml:
+  1: name: "Publish Tikkox packages to NPM"
+
+.github/workflows/release.yml:
+  1: name: "Publish Tikkox packages to NPM on release trigger"
+
+apps/backend/medusa-config.ts:
+   30:       resolve: '@mercurjs/b2c-core',
+   34:       resolve: '@mercurjs/commission',
+   38:       resolve: '@mercurjs/algolia',
+   45:       resolve: '@mercurjs/reviews',
+   49:       resolve: '@mercurjs/requests',
+   53:       resolve: '@mercurjs/resend',
+   87:               '@mercurjs/payment-stripe-connect/providers/stripe-connect',
+  104:             resolve: '@mercurjs/resend/providers/resend',
+
+apps/backend/package.json:
+  37:     "@mercurjs/framework": "*",
+  38:     "@mercurjs/algolia": "*",
+  39:     "@mercurjs/b2c-core": "*",
+  40:     "@mercurjs/commission": "*",
+  41:     "@mercurjs/requests": "*",
+  42:     "@mercurjs/resend": "*",
+  43:     "@mercurjs/reviews": "*",
+  44:     "@mercurjs/stripe-tax-provider": "*",
+  45:     "@mercurjs/payment-stripe-connect": "*",
+
+apps/backend/README.md:
+  1: # Tikkox Backend
+  3: Marketplace backend for Tikkox.
+
+apps/backend/src/scripts/seed.ts:
+  76:   logger.info(`email: admin@mercurjs.com`)
+  79:   logger.info(`email: seller@mercurjs.com`)
+
+apps/backend/src/scripts/fixes/fix-onboarding-291025.ts:
+  9:  * The table may be missing, if the database was set up using affected Tikkox versions: 1.3.0, 1.4.0
+
+apps/backend/src/scripts/seed/seed-functions.ts:
+   21: import { SELLER_MODULE } from '@mercurjs/b2c-core/modules/seller'
+   26: } from '@mercurjs/b2c-core/workflows'
+   27: import { createCommissionRuleWorkflow } from '@mercurjs/commission/workflows'
+   31: } from '@mercurjs/framework'
+   43:     email: 'admin@mercurjs.com'
+   53:       email: 'admin@mercurjs.com',
+   66:         email: 'admin@mercurjs.com',
+  261:       email: 'seller@mercurjs.com',
+  272:         email: 'seller@mercurjs.com'
+  275:         name: 'MercurJS Store'
+
+apps/backend/src/scripts/seed/seed-products.ts:
+   13:       'https://tikkox-connect.s3.eu-central-1.amazonaws.com/AIR-FORCE-1-LUXE-UNISEX-1 -01JRYW1QY88H8T98HNPZF7NJTF.png',
+   39:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/AIR-FORCE-1-LUXE-UNISEX-1 -01JRYW1QY88H8T98HNPZF7NJTF.png'
+   42:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/AIR-FORCE-1-LUXE-UNISEX-2 -01JRYW1QY96TV72HCK602R8ASK.png'
+   55:       'https://tikkox-connect.s3.eu-central-1.amazonaws.com/New-Runner-Flag-1-01JRYW0TG1KQ5T688H810M9BE3.png',
+  179:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/New-Runner-Flag-1-01JRYW0TG1KQ5T688H810M9BE3.png'
+  191:       'https://tikkox-connect.s3.eu-central-1.amazonaws.com/CLASSIC-CUPSOLE-1 -01JRYVZQBJ85B2MPZ3Q0KTBYGA.png',
+  245:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/CLASSIC-CUPSOLE-1 -01JRYVZQBJ85B2MPZ3Q0KTBYGA.png'
+  258:       'https://tikkox-connect.s3.eu-central-1.amazonaws.com/STORM-96-2K-LITE-1-01JRYVZ58MYDM626NAX1E9ZDDQ.png',
+  300:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/STORM-96-2K-LITE-1-01JRYVZ58MYDM626NAX1E9ZDDQ.png'
+  313:       'https://tikkox-connect.s3.eu-central-1.amazonaws.com/U574-UNISEX-1-01JRYVYJVR8ZWQF87V8NS2HHX9.png',
+  341:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/U574-UNISEX-1-01JRYVYJVR8ZWQF87V8NS2HHX9.png'
+  344:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/U574-UNISEX-2-01JRYVYJVTX6NRM2CCEPR6T994.png'
+  357:       'https://tikkox-connect.s3.eu-central-1.amazonaws.com/Air-VaporMax-2023-Flyknit-Triple-Black-1 -01JRYVXVMV7D60YFGHGCY7FD1K.png',
+  381:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/Air-VaporMax-2023-Flyknit-Triple-Black-1 -01JRYVXVMV7D60YFGHGCY7FD1K.png'
+  384:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/Air-VaporMax-2023-Flyknit-Triple-Black-2 -01JRYVXVMZS1REFQNM6WKJWDPG.png'
+  397:       'https://tikkox-connect.s3.eu-central-1.amazonaws.com/Reelwind-1-01JRYVWVF8XVHG23RXMNAY2EFJ.png',
+  426:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/Reelwind-1-01JRYVWVF8XVHG23RXMNAY2EFJ.png'
+  439:       'https://tikkox-connect.s3.eu-central-1.amazonaws.com/U9060EEE-1-01JRYVW83SET4B4ZYZVSK39FDF.png',
+  484:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/U9060EEE-1-01JRYVW83SET4B4ZYZVSK39FDF.png'
+  497:       'https://tikkox-connect.s3.eu-central-1.amazonaws.com/u2735941527_Product_photography_of_brown_Adidas_samba_Sneaker_80c8f007-dcfa-4e5b-b8ac-bf88851a7376_0-01JRWZZ5V9M2ZC0K0WSC96E4AZ.png',
+  523:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/u2735941527_Product_photography_of_brown_Adidas_samba_Sneaker_80c8f007-dcfa-4e5b-b8ac-bf88851a7376_0-01JRWZZ5V9M2ZC0K0WSC96E4AZ.png'
+  536:       'https://tikkox-connect.s3.eu-central-1.amazonaws.com/u2735941527_Product_photography_of_green_converse_Sneakers_no_1ef027ea-f31f-4996-b419-63f85716a277_1-01JRWZYCWYAD4QVMRRTFVWHHDK.png',
+  560:         url: 'https://tikkox-connect.s3.eu-central-1.amazonaws.com/u2735941527_Product_photography_of_green_converse_Sneakers_no_1ef027ea-f31f-4996-b419-63f85716a277_1-01JRWZYCWYAD4QVMRRTFVWHHDK.png'
+
+packages/framework/package.json:
+   2:   "name": "@mercurjs/framework",
+   3:   "author": "MercurJS <hello@mercurjs.com> (https://mercurjs.com)",
+   6:     "url": "https://github.com/mercurjs/tikkox"
+   9:     "tikkox",
+  12:     "mercurjs"
+
+packages/framework/README.md:
+   1: ![Tikkox Main Cover](https://cdn.prod.website-files.com/6790aeffc4b432ccaf1b56e5/67a225dc6fa298afc1cc4ae6_Tikkox%20Cover.png)
+   4:   <h1>Tikkox <br> Open Source Marketplace Platform</h1> 
+   6:   <a href="https://github.com/mercurjs/tikkox/tree/main?tab=MIT-1-ov-file">
+  16:     <a href="https://mercurjs.com/">Tikkox</a> |   <a href="https://docs.mercurjs.com/">Docs</a> 
+  20: # @mercurjs/framework
+  22: This package is a part of MercurJS! Check our <a href="https://github.com/mercurjs/tikkox">Github</a> for more information!
+
+packages/framework/src/utils/store.ts:
+  17:   const storeName = store?.name || "Tikkox";
+  19:     process.env.STOREFRONT_URL || "https://mercurjs.com";
+
+packages/modules/algolia/package.json:
+   2:   "name": "@mercurjs/algolia",
+   4:   "author": "MercurJS <hello@mercurjs.com> (https://mercurjs.com)",
+   7:     "url": "https://github.com/mercurjs/tikkox"
+  11:     "tikkox",
+  14:     "mercurjs"
+  46:     "@mercurjs/framework": "*",
+  67:     "@mercurjs/framework": "*"
+
+packages/modules/algolia/README.md:
+   1: ![Tikkox Main Cover](https://cdn.prod.website-files.com/6790aeffc4b432ccaf1b56e5/67a225dc6fa298afc1cc4ae6_Tikkox%20Cover.png)
+   4:   <h1>Tikkox <br> Open Source Marketplace Platform</h1> 
+   6:   <a href="https://github.com/mercurjs/tikkox/tree/main?tab=MIT-1-ov-file">
+  16:     <a href="https://mercurjs.com/">Tikkox</a> |   <a href="https://docs.mercurjs.com/">Docs</a> 
+  20: # @mercurjs/algolia
+  22: This package is a part of MercurJS! Check our <a href="https://github.com/mercurjs/tikkox">Github</a> for more information!
+
+packages/modules/algolia/src/api/admin/algolia/route.ts:
+  4: import { IndexType } from "@mercurjs/framework";
+
+packages/modules/algolia/src/modules/algolia/service.ts:
+  11: import { AlgoliaEntity, IndexType } from '@mercurjs/framework'
+
+packages/modules/algolia/src/subscribers/algolia-products-changed.ts:
+  4: import { AlgoliaEvents, IndexType } from '@mercurjs/framework'
+
+packages/modules/algolia/src/subscribers/algolia-products-deleted.ts:
+  5: import { AlgoliaEvents, IndexType } from '@mercurjs/framework'
+
+packages/modules/algolia/src/subscribers/utils/algolia-product.ts:
+  13: } from '@mercurjs/framework'
+
+packages/modules/algolia/src/subscribers/utils/algolia-reviews.ts:
+  6: import { AlgoliaReviewValidator } from '@mercurjs/framework'
+
+packages/modules/algolia/src/workflows/algolia/steps/sync-algolia-products.ts:
+  5: import { AlgoliaEvents, IndexType } from "@mercurjs/framework";
+
+packages/modules/b2c-core/package.json:
+   2:   "name": "@mercurjs/b2c-core",
+   4:   "author": "MercurJS <hello@mercurjs.com> (https://mercurjs.com)",
+   7:     "url": "https://github.com/mercurjs/tikkox"
+  11:     "tikkox",
+  14:     "mercurjs"
+  46:     "@mercurjs/framework": "*",
+  67:     "@mercurjs/framework": "*"
+
+packages/modules/b2c-core/README.md:
+   1: ![Tikkox Main Cover](https://cdn.prod.website-files.com/6790aeffc4b432ccaf1b56e5/67a225dc6fa298afc1cc4ae6_Tikkox%20Cover.png)
+   4:   <h1>Tikkox <br> Open Source Marketplace Platform</h1> 
+   6:   <a href="https://github.com/mercurjs/tikkox/tree/main?tab=MIT-1-ov-file">
+  16:     <a href="https://mercurjs.com/">Tikkox</a> |   <a href="https://docs.mercurjs.com/">Docs</a> 
+  20: # @mercurjs/b2c-core
+  22: This package is a part of MercurJS! Check our <a href="https://github.com/mercurjs/tikkox">Github</a> for more information!
+
+packages/modules/b2c-core/src/api/admin/configuration/validators.ts:
+  5: import { ConfigurationRuleType } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/admin/sellers/validators.ts:
+  5: import { buildHostAddress, Hosts, StoreStatus } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/hooks/payouts/route.ts:
+  4: import { PayoutWebhookEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/store/products/search/route.ts:
+  10: } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/attributes/validators.ts:
+  5: import { AttributeUIComponent } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/campaigns/middlewares.ts:
+  7: import { checkResourceOwnershipByResourceId, filterBySellerId } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/campaigns/route.ts:
+  6: import { fetchSellerByAuthActorId } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/fulfillment-sets/[id]/route.ts:
+  5: import { IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/fulfillment-sets/[id]/service-zones/[zone_id]/route.ts:
+  8: import { IntermediateEvents } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/inventory-items/[id]/route.ts:
+  5: import { IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/inventory-items/[id]/location-levels/route.ts:
+  5: import { IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/inventory-items/[id]/location-levels/[location_id]/route.ts:
+  5: import { IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/inventory-items/[id]/location-levels/batch/route.ts:
+  8: import { IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/inventory-items/location-levels/batch/route.ts:
+  5: import { IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/invites/route.ts:
+  7: import { SellerTeamInviteEvent } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/invites/validators.ts:
+  5: import { MemberRole } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/products/middlewares.ts:
+  10: import { ConfigurationRuleType } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/products/route.ts:
+  9: import { ProductRequestUpdatedEvent } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/products/[id]/route.ts:
+  18: import { ProductUpdateRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/products/[id]/options/route.ts:
+  11: import { ProductUpdateRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/products/[id]/options/[option_id]/route.ts:
+  18: import { ProductUpdateRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/products/[id]/status/route.ts:
+  11: import { ConfigurationRuleType } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/products/[id]/variants/route.ts:
+  16: import { ProductUpdateRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/products/[id]/variants/[variant_id]/route.ts:
+  18: import { ProductUpdateRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/products/batch/route.ts:
+  16: import { ConfigurationRuleType } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/sellers/route.ts:
+  12: import { SellerRequest } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/shipping-options/route.ts:
+  8: import { IntermediateEvents } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/shipping-options/[id]/route.ts:
+  8: import { IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/stock-locations/route.ts:
+  8: import { IntermediateEvents } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/api/vendor/stock-locations/[id]/route.ts:
+  8: import { IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/api/vendor/stock-locations/[id]/fulfillment-sets/route.ts:
+  7: import { IntermediateEvents } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/jobs/daily-payouts-summary.ts:
+  8: import { PayoutAccountStatus, PayoutSummaryEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/jobs/daily-payouts.ts:
+  8: import { PayoutWorkflowEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/modules/attribute/service.ts:
+  2: import { UpdateAttributeDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/modules/attribute/models/attribute.ts:
+  3: import { AttributeUIComponent } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/modules/configuration/index.ts:
+  4: import { ConfigurationRuleDefaults } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/modules/configuration/service.ts:
+  7: } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/modules/payout/service.ts:
+  20: } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/modules/payout/models/payout-account.ts:
+  3: import { PayoutAccountStatus } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/modules/payout/services/provider.ts:
+  19: } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/modules/seller/service.ts:
+  14: import { MemberInviteDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/modules/seller/models/invite.ts:
+  3: import { MemberRole } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/modules/seller/models/member.ts:
+  3: import { MemberRole } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/modules/seller/models/seller.ts:
+  3: import { StoreStatus } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/modules/wishlist/utils.ts:
+  5: import { WishlistItem } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/shared/infra/http/middlewares/check-configuration-rule.ts:
+  10: import { ConfigurationRuleType } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/shared/infra/http/middlewares/store-active-guard.ts:
+  5: import { StoreStatus } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/shared/infra/http/utils/products.ts:
+  5: import { AttributeDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/shared/infra/http/utils/seller.ts:
+  4: import { SellerDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/subscribers/algolia-fulfillment-set-changed.ts:
+  4: import { AlgoliaEvents, IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/subscribers/algolia-inventory-item.changed.ts:
+  4: import { AlgoliaEvents, IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/subscribers/algolia-service-zone-changed.ts:
+  4: import { AlgoliaEvents, IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/subscribers/algolia-shipping-option-changed.ts:
+  4: import { AlgoliaEvents, IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/subscribers/algolia-stock-location-changed.ts:
+  4: import { AlgoliaEvents, IntermediateEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/subscribers/notification-admin-new-order-set.ts:
+  4: import { OrderSetWorkflowEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/subscribers/order-set-placed-payment-capture.ts:
+  9: import { OrderSetWorkflowEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/subscribers/payout-order.ts:
+  3: import { PayoutWorkflowEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/subscribers/payout-webhook.ts:
+  6: } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/subscribers/seller-creation-request-accepted.ts:
+  6: } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/subscribers/seller-status-changed.ts:
+  4: import { SellerEvents, StoreStatus, AlgoliaEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/attribute/steps/create-attribute-possible-values.ts:
+  7: import { CreateAttributeValueDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/attribute/steps/create-attribute-value.ts:
+  7: import { CreateProductAttributeValueDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/attribute/steps/create-attributes.ts:
+  8: import { CreateAttributeDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/attribute/steps/update-attribute-possible-value.ts:
+  7: import { UpdateAttributeValueDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/attribute/steps/update-attributes.ts:
+  10: import { UpdateAttributeDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/attribute/steps/validate-attribute-value.ts:
+  8: import { CreateProductAttributeValueDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/attribute/utils/products-created-handler.ts:
+  4: import { ProductAttributeValueDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/attribute/utils/products-updated-handler.ts:
+  9: import { ProductAttributeValueDTO } from '@mercurjs/framework';
+
+packages/modules/b2c-core/src/workflows/attribute/utils/validate-attribute-values-to-link.ts:
+  14: import { ProductAttributeValueDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/attribute/workflows/create-attribute-possible-values.ts:
+  6: import { CreateAttributeValueDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/attribute/workflows/create-attribute-value.ts:
+  10: import { CreateProductAttributeValueDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/attribute/workflows/create-attributes.ts:
+  13: import { CreateAttributeDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/attribute/workflows/update-attribute-possible-value.ts:
+  6: import { UpdateAttributeValueDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/attribute/workflows/update-attributes.ts:
+  15: import { UpdateAttributeDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/cart/steps/create-order-set.ts:
+  3: import { CreateOrderSetDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/cart/steps/validate-cart-sellers.ts:
+  8: import { StoreStatus } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/cart/workflows/split-and-complete-cart.ts:
+  34: import { OrderSetWorkflowEvents } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/collection-detail/steps/upsert-collection-detail-gallery.ts:
+  2: import { CollectionMediaInput } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/collection-detail/steps/upsert-collection-detail-media.ts:
+  2: import { CollectionMediaInput } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/collection-detail/workflows/update-collection-detail.ts:
+  2: import { UpdateCollectionDetailDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/configuration/steps/create-configuration-rule.ts:
+  4: import { CreateConfigurationRuleDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/configuration/steps/update-configuration-rule.ts:
+  7: import { UpdateConfigurationRuleDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/configuration/workflows/create-configuration-rule.ts:
+  3: import { CreateConfigurationRuleDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/configuration/workflows/update-configuration-rule.ts:
+  3: import { UpdateConfigurationRuleDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/fulfillment-set/create-vendor-service-zone.ts:
+  13: import { IntermediateEvents } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/fulfillment-set/delete-vendor-service-zone.ts:
+  12: import { IntermediateEvents } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/hooks/product-collections-updated.ts:
+  4: import { AlgoliaEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/hooks/product-created.ts:
+  7: import { AlgoliaEvents } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/hooks/product-deleted.ts:
+  4: import { AlgoliaEvents, ProductRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/hooks/product-options-updated.ts:
+  4: import { AlgoliaEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/hooks/product-tags-updated.ts:
+  4: import { AlgoliaEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/hooks/product-updated.ts:
+  4: import { AlgoliaEvents } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/hooks/product-variants-updated.ts:
+  4: import { AlgoliaEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/order/steps/calculate-payout-for-order.ts:
+  4: import { SplitOrderPaymentDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/order/steps/create-payout.ts:
+  3: import { CreatePayoutDTO, PayoutDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/order/steps/validate-seller-payout-account.ts:
+  3: import { SellerWithPayoutAccountDTO, PayoutAccountStatus } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/order/workflows/process-payout-for-order.ts:
+  10: import { PayoutWorkflowEvents } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/order-set/utils/format-order-sets.ts:
+  13: } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/payout/steps/create-payout-reversal.ts:
+  4: import { PayoutDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/payout/steps/update-payout-account.ts:
+  3: import { PayoutAccountDTO, UpdatePayoutAccountDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/payout/workflows/process-payout-webhook-action.ts:
+  8: } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/product/steps/update-product-status.ts:
+  4: import { AlgoliaEvents } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/seller/steps/create-member-invites.ts:
+  3: import { CreateMemberInviteDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/create-member.ts:
+  3: import { CreateMemberDTO, MemberDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/create-payment-account.ts:
+  3: import { CreatePayoutAccountDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/create-payout-onboarding.ts:
+  3: import { CreateOnboardingDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/create-seller-onboarding.ts:
+  3: import { SellerDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/create-seller-shipping-profile.ts:
+  5: import { SellerDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/create-seller.ts:
+  4: import { CreateSellerDTO, SellerDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/delete-member.ts:
+  4: import { MemberRole } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/send-invitation-email.ts:
+  8: import { CreateSellerInvitationDTO, fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/update-member-invite.ts:
+  3: import { MemberInviteDTO, UpdateMemberInviteDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/update-member.ts:
+  3: import { MemberDTO, UpdateMemberDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/update-seller.ts:
+  4: import { SellerDTO, SellerEvents, UpdateSellerDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/steps/validate-member-invites.ts:
+  3: import { AcceptMemberInviteDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/workflows/accept-member-invite.ts:
+  5: import { AcceptMemberInviteDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/workflows/create-onboarding-for-seller.ts:
+  3: import { CreateOnboardingDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/seller/workflows/create-payout-account-for-seller.ts:
+  4: import { CreatePayoutAccountDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/workflows/create-seller.ts:
+  9: import { CreateMemberDTO, CreateSellerDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/workflows/import-seller-products.ts:
+  15: } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/workflows/invite-member.ts:
+  3: import { CreateMemberInviteDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/seller/workflows/invite-seller.ts:
+  3: import { CreateSellerInvitationDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/seller/workflows/update-member.ts:
+  3: import { UpdateMemberDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/seller/workflows/update-seller.ts:
+  3: import { UpdateSellerDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/split-order-payment/steps/create-split-order-payments.ts:
+  8: } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/split-order-payment/steps/update-split-order-payment.ts:
+  6: } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/split-order-payment/steps/validate-refund-split-order-payment.ts:
+  4: import { RefundSplitOrderPaymentsDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/split-order-payment/workflows/partial-payment-refund.ts:
+  18: import { RefundSplitOrderPaymentsDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/split-order-payment/workflows/refund-split-order-payment.ts:
+  7: import { RefundSplitOrderPaymentsDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/wishlist/steps/create-wishlist.ts:
+  4: import { CreateWishlistDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/wishlist/steps/delete-wishlist.ts:
+  4: import { DeleteWishlistDTO } from "@mercurjs/framework";
+
+packages/modules/b2c-core/src/workflows/wishlist/workflows/create-wishlist.ts:
+  6: import { CreateWishlistDTO } from '@mercurjs/framework'
+
+packages/modules/b2c-core/src/workflows/wishlist/workflows/delete-wishlist.ts:
+  6: import { DeleteWishlistDTO } from '@mercurjs/framework'
+
+packages/modules/commission/package.json:
+   2:   "name": "@mercurjs/commission",
+   4:   "author": "MercurJS <hello@mercurjs.com> (https://mercurjs.com)",
+   7:     "url": "https://github.com/mercurjs/tikkox"
+  11:     "tikkox",
+  14:     "mercurjs"
+  46:     "@mercurjs/framework": "*",
+  67:     "@mercurjs/framework": "*"
+
+packages/modules/commission/README.md:
+   1: ![Mercur Main Cover](https://cdn.prod.website-files.com/6790aeffc4b432ccaf1b56e5/67a225dc6fa298afc1cc4ae6_Mercur%20Cover.png)
+   4:   <h1>Mercur <br> Open Source Marketplace Platform</h1> 
+   6:   <a href="https://github.com/mercurjs/tikkox/tree/main?tab=MIT-1-ov-file">
+  16:     <a href="https://mercurjs.com/">Mercur</a> |   <a href="https://docs.mercurjs.com/">Docs</a> 
+  20: # @mercurjs/commission
+  22: This package is a part of MercurJS! Check our <a href="https://github.com/mercurjs/tikkox">Github</a> for more information!
+
+packages/modules/commission/src/api/vendor/commission/route.ts:
+  6: import { fetchSellerByAuthActorId } from "@mercurjs/framework";
+
+packages/modules/commission/src/api/vendor/orders/middlewares.ts:
+  5: } from "@mercurjs/framework";
+
+packages/modules/commission/src/modules/commission/service.ts:
+  8: } from "@mercurjs/framework";
+
+packages/modules/commission/src/subscribers/commission-order-set-placed.ts:
+  4: import { OrderSetWorkflowEvents, SELLER_ORDER_LINK } from "@mercurjs/framework";
+
+packages/modules/commission/src/workflows/commission/steps/calculate-commission-lines.ts:
+  17: } from "@mercurjs/framework";
+
+packages/modules/commission/src/workflows/commission/steps/check-for-duplicate.ts:
+  11: } from "@mercurjs/framework";
+
+packages/modules/commission/src/workflows/commission/steps/create-commission-lines.ts:
+  7: import { CreateCommissionLineDTO } from "@mercurjs/framework";
+
+packages/modules/commission/src/workflows/commission/steps/create-commission-rule.ts:
+  11: } from "@mercurjs/framework";
+
+packages/modules/commission/src/workflows/commission/steps/list-commission-lines.ts:
+  9: import { SELLER_ORDER_LINK } from "@mercurjs/framework";
+
+packages/modules/commission/src/workflows/commission/steps/update-commission-rule.ts:
+  10: } from "@mercurjs/framework";
+
+packages/modules/commission/src/workflows/commission/workflows/create-commission-rule.ts:
+  7: import { CreateCommissionRuleDTO } from "@mercurjs/framework";
+
+packages/modules/commission/src/workflows/commission/workflows/list-commission-rules.ts:
+  7: import { AdminCommissionAggregate } from '@mercurjs/framework'
+
+packages/modules/commission/src/workflows/commission/workflows/update-commission-rule.ts:
+  3: import { UpdateCommissionRuleDTO } from '@mercurjs/framework'
+
+packages/modules/commission/src/workflows/commission/workflows/upsert-default-commission-rule.ts:
+  9: import { CreateCommissionRuleDTO } from '@mercurjs/framework'
+
+packages/modules/payment-stripe-connect/package.json:
+   2:   "name": "@mercurjs/payment-stripe-connect",
+   4:   "author": "MercurJS <hello@mercurjs.com> (https://mercurjs.com)",
+   7:     "url": "https://github.com/mercurjs/tikkox"
+  11:     "tikkox",
+  14:     "mercurjs"
+  46:     "@mercurjs/framework": "*",
+  66:     "@mercurjs/framework": "*",
+
+packages/modules/payment-stripe-connect/README.md:
+   1: ![Tikkox Main Cover](https://cdn.prod.website-files.com/6790aeffc4b432ccaf1b56e5/67a225dc6fa298afc1cc4ae6_Tikkox%20Cover.png)
+   4:   <h1>Tikkox <br> Open Source Marketplace Platform</h1> 
+   6:   <a href="https://github.com/mercurjs/tikkox/tree/main?tab=MIT-1-ov-file">
+  16:     <a href="https://mercurjs.com/">Tikkox</a> |   <a href="https://docs.mercurjs.com/">Docs</a> 
+  20: # @mercurjs/payment-stripe-connect
+  22: This package is a part of MercurJS! Check our <a href="https://github.com/mercurjs/tikkox">Github</a> for more information!
+
+packages/modules/payment-stripe-connect/src/providers/stripe-connect/core/stripe-connect-provider.ts:
+  43: } from "@mercurjs/framework";
+
+packages/modules/payment-stripe-connect/src/providers/stripe-connect/services/stripe-connect-card-provider.ts:
+  2: import { PaymentIntentOptions, PaymentProviderKeys } from "@mercurjs/framework";
+
+packages/modules/requests/package.json:
+   2:   "name": "@mercurjs/requests",
+   4:   "author": "MercurJS <hello@mercurjs.com> (https://mercurjs.com)",
+   7:     "url": "https://github.com/mercurjs/tikkox"
+  11:     "tikkox",
+  14:     "mercurjs"
+  46:     "@mercurjs/framework": "*",
+  67:     "@mercurjs/framework": "*"
+
+packages/modules/requests/README.md:
+   1: ![Tikkox Main Cover](https://cdn.prod.website-files.com/6790aeffc4b432ccaf1b56e5/67a225dc6fa298afc1cc4ae6_Tikkox%20Cover.png)
+   4:   <h1>Tikkox <br> Open Source Marketplace Platform</h1> 
+   6:   <a href="https://github.com/mercurjs/tikkox/tree/main?tab=MIT-1-ov-file">
+  16:     <a href="https://mercurjs.com/">Tikkox</a> |   <a href="https://docs.mercurjs.com/">Docs</a> 
+  20: # @mercurjs/requests
+  22: This package is a part of MercurJS! Check our <a href="https://github.com/mercurjs/tikkox">Github</a> for more information!
+
+packages/modules/requests/src/api/store/return-request/middlewares.ts:
+  8: import { checkCustomerResourceOwnershipByResourceId } from '@mercurjs/framework'
+
+packages/modules/requests/src/api/store/return-request/route.ts:
+  7: import { SELLER_ORDER_LINK } from "@mercurjs/framework";
+
+packages/modules/requests/src/api/vendor/requests/middlewares.ts:
+  10: } from '@mercurjs/framework';
+
+packages/modules/requests/src/api/vendor/requests/route.ts:
+  8: import { fetchSellerByAuthActorId } from "@mercurjs/framework";
+
+packages/modules/requests/src/api/vendor/requests/batch/route.ts:
+  11: import { fetchSellerByAuthActorId } from '@mercurjs/framework';
+
+packages/modules/requests/src/api/vendor/return-request/middlewares.ts:
+  17: } from "@mercurjs/framework";
+
+packages/modules/requests/src/links/seller-request.ts:
+  4: import { SellerModuleSellerLinkable } from "@mercurjs/framework";
+
+packages/modules/requests/src/links/seller-return-request.ts:
+  4: import { SellerModuleSellerLinkable } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/import-seller-products-to-create.ts:
+  6: } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/notification-admin-request-created.ts:
+  4: import { HumanizeTypes, RequestDTO, RequestUpdated } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/notification-seller-product-category-request-accepted.ts:
+  3: import { ProductCategoryRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/notification-seller-product-category-request-rejected.ts:
+  3: import { ProductCategoryRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/notification-seller-product-collection-request-accepted.ts:
+  3: import { ProductCollectionRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/notification-seller-product-collection-request-rejected.ts:
+  3: import { ProductCollectionRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/notification-seller-product-request-accepted.ts:
+  8: } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/notification-seller-product-request-rejected.ts:
+  4: import { ProductRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/notification-seller-product-tag-request-accepted.ts:
+  3: import { ProductTagRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/notification-seller-product-tag-request-rejected.ts:
+  3: import { ProductTagRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/notification-seller-product-type-request-accepted.ts:
+  3: import { ProductTypeRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/notification-seller-product-type-request-rejected.ts:
+  3: import { ProductTypeRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/product-deleted.ts:
+  3: import { ProductRequestUpdatedEvent } from '@mercurjs/framework';
+
+packages/modules/requests/src/subscribers/product-request-created.ts:
+  8: } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/product-request-to-create.ts:
+  6: } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/product-update-request-created.ts:
+  8: } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/product-update-request-to-create.ts:
+  8: } from "@mercurjs/framework";
+
+packages/modules/requests/src/subscribers/seller-creation-request-to-create.ts:
+  3: import { CreateRequestDTO, SellerRequest } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/order-return-request/steps/create-return-object.ts:
+  5: import { OrderReturnRequestDTO } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/order-return-request/steps/create-return-request.ts:
+  3: import { CreateOrderReturnRequestDTO } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/order-return-request/steps/retrieve-order-from-return-request.ts:
+  7: } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/order-return-request/steps/update-return-request.ts:
+  7: } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/order-return-request/steps/validate-order-return-request.ts:
+  7: import { CreateOrderReturnRequestDTO } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/order-return-request/workflows/create-return-request.ts:
+  10: import { CreateOrderReturnRequestDTO, SELLER_MODULE } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/order-return-request/workflows/proceed-return-request.ts:
+  15: } from '@mercurjs/framework'
+
+packages/modules/requests/src/workflows/order-return-request/workflows/update-return-request.ts:
+  13: } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/steps/create-handle-from-name.ts:
+  2: import { AcceptRequestDTO } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/steps/create-request.ts:
+  3: import { CreateRequestDTO } from '@mercurjs/framework';
+
+packages/modules/requests/src/workflows/requests/steps/update-related-product-status.ts:
+  7: import { updateProductStatusWorkflow } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/steps/update-request-data.ts:
+  4: import { UpdateRequestDataDTO } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/steps/update-request.ts:
+  3: import { UpdateRequestDTO } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/workflows/accept-product-category-request.ts:
+  4: import { AcceptRequestDTO } from '@mercurjs/framework'
+
+packages/modules/requests/src/workflows/requests/workflows/accept-product-collection-request.ts:
+  5: import { AcceptRequestDTO } from '@mercurjs/framework'
+
+packages/modules/requests/src/workflows/requests/workflows/accept-product-collection-update-request.ts:
+  4: import { AcceptRequestDTO } from '@mercurjs/framework'
+
+packages/modules/requests/src/workflows/requests/workflows/accept-product-request.ts:
+  3: import { AcceptRequestDTO, updateProductStatusStep } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/workflows/accept-product-tag-request.ts:
+  7: import { AcceptRequestDTO } from '@mercurjs/framework'
+
+packages/modules/requests/src/workflows/requests/workflows/accept-product-type-request.ts:
+  7: import { AcceptRequestDTO } from '@mercurjs/framework'
+
+packages/modules/requests/src/workflows/requests/workflows/accept-review-remove-request.ts:
+  6: } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/workflows/accept-seller-creation-request.ts:
+  3: import { AcceptRequestDTO } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/workflows/create-product-request.ts:
+  15: } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/workflows/create-product-update-request.ts:
+  18: } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/workflows/create-request.ts:
+  16: } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/workflows/create-seller-creation-request.ts:
+  12: } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/workflows/import-seller-products-request.ts:
+  13: } from "@mercurjs/framework";
+
+packages/modules/requests/src/workflows/requests/workflows/update-request-data.ts:
+  3: import { UpdateRequestDataDTO } from '@mercurjs/framework'
+
+packages/modules/requests/src/workflows/requests/workflows/update-request.ts:
+  9: import { UpdateRequestDTO } from "@mercurjs/framework";
+
+packages/modules/resend/package.json:
+   2:   "name": "@mercurjs/resend",
+   4:   "author": "MercurJS <hello@mercurjs.com> (https://mercurjs.com)",
+   7:     "url": "https://github.com/mercurjs/tikkox"
+  11:     "tikkox",
+  14:     "mercurjs"
+  41:     "@mercurjs/framework": "*",
+  63:     "@mercurjs/framework": "*",
+
+packages/modules/resend/README.md:
+   1: ![Tikkox Main Cover](https://cdn.prod.website-files.com/6790aeffc4b432ccaf1b56e5/67a225dc6fa298afc1cc4ae6_Tikkox%20Cover.png)
+   4:   <h1>Tikkox <br> Open Source Marketplace Platform</h1> 
+   6:   <a href="https://github.com/mercurjs/tikkox/tree/main?tab=MIT-1-ov-file">
+  16:     <a href="https://mercurjs.com/">Tikkox</a> |   <a href="https://docs.mercurjs.com/">Docs</a> 
+  20: # @mercurjs/resend
+  22: This package is a part of MercurJS! Check our <a href="https://github.com/mercurjs/tikkox">Github</a> for more information!
+
+packages/modules/resend/src/subscribers/notification-admin-request-created.ts:
+  11: } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-admin-user-invite-created.ts:
+  4: import { Hosts, buildHostAddress, fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-all-password-reset.ts:
+  6: import { actorTypeToHost, buildResetPasswordUrl, fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-buyer-account-created.ts:
+  5: import { fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-buyer-cancel-order.ts:
+  6: import { Hosts, buildHostAddress, fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-buyer-new-order.ts:
+  10: import { Hosts, buildHostAddress, fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-buyer-order-transfer-request.ts:
+  12: import { Hosts, buildHostAddress, fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-seller-account-request-accepted.ts:
+  8: } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-seller-account-request-rejected.ts:
+  8: } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-seller-cancel-order.ts:
+  6: import { Hosts, buildHostAddress, fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-seller-new-order.ts:
+  9: import { fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-seller-payout-summary.ts:
+  4: import { PayoutSummaryEvents, fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-seller-product-request-accepted.ts:
+  7: } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-seller-product-request-rejected.ts:
+  4: import { ProductRequestUpdatedEvent, fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-seller-seller-request-created.ts:
+  4: import { RequestDTO, SellerRequest, fetchStoreData } from "@mercurjs/framework";
+
+packages/modules/resend/src/subscribers/notification-seller-team-invite.ts:
+  4: import { SellerTeamInviteEvent, fetchStoreData, buildInviteUrl } from "@mercurjs/framework";
+
+packages/modules/reviews/package.json:
+   2:   "name": "@mercurjs/reviews",
+   4:   "author": "MercurJS <hello@mercurjs.com> (https://mercurjs.com)",
+   7:     "url": "https://github.com/mercurjs/tikkox"
+  11:     "tikkox",
+  14:     "mercurjs"
+  46:     "@mercurjs/framework": "*",
+  67:     "@mercurjs/framework": "*"
+
+packages/modules/reviews/README.md:
+   6:   <a href="https://github.com/mercurjs/tikkox/tree/main?tab=MIT-1-ov-file">
+  16:     <a href="https://mercurjs.com/">Tikkox</a> |   <a href="https://docs.mercurjs.com/">Docs</a> 
+  20: # @mercurjs/reviews
+  22: This package is a part of MercurJS! Check our <a href="https://github.com/mercurjs/tikkox">Github</a> for more information!
+
+packages/modules/reviews/src/api/admin/reviews/middlewares.ts:
+  4: import { applyReferenceFilter } from "@mercurjs/framework";
+
+packages/modules/reviews/src/api/store/reviews/middlewares.ts:
+  8: import { checkCustomerResourceOwnershipByResourceId } from "@mercurjs/framework";
+
+packages/modules/reviews/src/api/vendor/sellers/middlewares.ts:
+  11: } from "@mercurjs/framework";
+
+packages/modules/reviews/src/links/seller-review.ts:
+  4: import { SellerModuleSellerLinkable } from "@mercurjs/framework";
+
+packages/modules/reviews/src/subscribers/remove-review-request-removed.ts:
+  2: import { RemoveReviewRequestUpdatedEvent } from "@mercurjs/framework";
+
+packages/modules/reviews/src/workflows/review/steps/create-review.ts:
+  4: import { CreateReviewDTO } from "@mercurjs/framework";
+
+packages/modules/reviews/src/workflows/review/steps/update-review.ts:
+  3: import { UpdateReviewDTO } from "@mercurjs/framework";
+
+packages/modules/reviews/src/workflows/review/steps/validate-review.ts:
+  7: import { CreateReviewDTO } from "@mercurjs/framework";
+
+packages/modules/reviews/src/workflows/review/workflows/create-review.ts:
+  13: import { AlgoliaEvents, CreateReviewDTO } from "@mercurjs/framework";
+
+packages/modules/reviews/src/workflows/review/workflows/update-review.ts:
+  8: import { AlgoliaEvents, UpdateReviewDTO } from "@mercurjs/framework";
+
+packages/modules/stripe-tax-provider/package.json:
+   2:   "name": "@mercurjs/stripe-tax-provider",
+   4:   "author": "MercurJS <hello@mercurjs.com> (https://mercurjs.com)",
+   7:     "url": "https://github.com/mercurjs/tikkox"
+  14:     "mercurjs"
+  46:     "@mercurjs/framework": "*",
+  67:     "@mercurjs/framework": "*",
+
+packages/modules/stripe-tax-provider/README.md:
+   6:   <a href="https://github.com/mercurjs/tikkox/tree/main?tab=MIT-1-ov-file">
+  16:     <a href="https://mercurjs.com/">Tikkox</a> |   <a href="https://docs.mercurjs.com/">Docs</a> 
+  20: # @mercurjs/stripe-tax-provider
+  22: This package is a part of MercurJS! Check our <a href="https://github.com/mercurjs/tikkox">Github</a> for more information!

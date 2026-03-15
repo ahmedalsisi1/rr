@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Tikkox Marketplace</title>
+
+<style>
+
+body{
+background:#000;
+color:white;
+font-family:Arial;
+margin:0;
+}
+
+header{
+background:black;
+padding:20px;
+border-bottom:1px solid #333;
+}
+
+.logo{
+color:#D4AF37;
+font-size:28px;
+font-weight:bold;
+}
+
+nav a{
+color:#D4AF37;
+margin-right:20px;
+cursor:pointer;
+}
+
+.container{
+padding:30px;
+}
+
+button{
+background:#D4AF37;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+}
+
+.card{
+background:#111;
+padding:15px;
+margin:10px;
+border:1px solid #333;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<span class="logo">Tikkox</span>
+
+<nav>
+
+<a onclick="home()">Home</a>
+<a onclick="products()">Products</a>
+<a onclick="vendors()">Vendors</a>
+<a onclick="login()">Login</a>
+
+</nav>
+
+</header>
+
+<div class="container" id="app">
+
+<h2>Welcome to Tikkox Marketplace</h2>
+
+</div>
+
+<script>
+
+const API = "http://localhost:9000"
+
+
+function home(){
+
+document.getElementById("app").innerHTML = `
+<h2>Welcome to Tikkox</h2>
+<p>The future marketplace</p>
+`
+
+}
+
+
+
+async function products(){
+
+const res = await fetch(API + "/store/products")
+
+const data = await res.json()
+
+let html = "<h2>Products</h2>"
+
+data.products.forEach(p => {
+
+html += `
+<div class="card">
+
+<h3>${p.title}</h3>
+
+<p>${p.description || ""}</p>
+
+</div>
+`
+
+})
+
+document.getElementById("app").innerHTML = html
+
+}
+
+
+
+async function vendors(){
+
+const res = await fetch(API + "/vendors")
+
+const data = await res.json()
+
+let html = "<h2>Vendors</h2>"
+
+data.forEach(v => {
+
+html += `
+<div class="card">
+
+<h3>${v.name}</h3>
+
+</div>
+`
+
+})
+
+document.getElementById("app").innerHTML = html
+
+}
+
+
+
+function login(){
+
+document.getElementById("app").innerHTML = `
+
+<h2>Login</h2>
+
+<input placeholder="Email"><br><br>
+
+<input placeholder="Password" type="password"><br><br>
+
+<button>Login</button>
+
+`
+
+}
+
+</script>
+
+</body>
+
+</html>
